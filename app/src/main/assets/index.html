@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AE86 INITIAL D SIMULATOR</title>
+<style>
+body{background:#080b10;color:white;font-family:Arial;text-align:center;margin:0;padding:15px}
+h1{color:#ffbd45;font-size:23px}
+.panel{background:#172331;border-radius:15px;padding:18px;margin:12px auto;max-width:500px}
+.rpm{font-size:48px;color:#ffbd45;font-weight:bold}
+.speed{font-size:35px}
+button,select{padding:13px;margin:5px;border:0;border-radius:9px;background:#34495e;color:white;font-size:16px}
+input{width:90%;accent-color:orange}
+.bar{height:15px;background:#333;border-radius:10px;overflow:hidden}
+#fill{height:100%;width:0;background:linear-gradient(90deg,green,orange,red)}
+</style>
+</head>
+<body>
+<h1>TOYOTA AE86</h1>
+<div class="panel">
+<h2>4A-GE ENGINE SIMULATOR</h2>
+<select id="mode" onchange="changeMode()">
+<option value="stock">ORIGINAL 4A-GE 16V</option>
+<option value="tuned">INITIAL D TUNED 11K</option>
+</select>
+<p>OTÁČKY MOTORA</p>
+<div class="rpm"><span id="rpm">900</span> RPM</div>
+<div class="bar"><div id="fill"></div></div>
+<p>RÝCHLOSŤ</p>
+<div class="speed"><span id="speed">0</span> km/h</div>
+<p>PREVOD: <span id="gear">N</span></p>
+</div>
+<div class="panel">
+<p>VÝKON: <span id="power">130 PS</span></p>
+<p>OBMEDZOVAČ: <span id="limit">7600</span> RPM</p>
+<button onclick="shift(-1)">- PODRADIŤ</button>
+<button onclick="shift(1)">+ RADIŤ</button>
+</div>
+<div class="panel">
+<p>PLYN</p>
+<input type="range" id

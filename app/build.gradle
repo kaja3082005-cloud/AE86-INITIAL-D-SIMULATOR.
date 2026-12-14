@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace 'cz.ae86.initiald'
+    namespace 'cz.ae86.drive'
     compileSdk 35
 
     defaultConfig {
